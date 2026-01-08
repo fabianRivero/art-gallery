@@ -1,0 +1,64 @@
+footer {
+  margin-top: 80px;
+  padding: 15px 20px 30px 20px;
+  background-color: #151515;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+footer h3 {
+  font-size: 1.3rem;
+  display: flex;
+  flex-direction: column;
+  line-height: 20px;
+}
+footer p {
+  font-size: 1rem;
+  margin-bottom: 35px;
+}
+footer .socials {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+footer .socials img {
+  gap: 10px;
+  width: 18px;
+}
+@media (min-width: 768px) {
+  footer {
+    flex-direction: row;
+    height: 100px;
+    justify-content: space-between;
+    align-items: start;
+    gap: 17vw;
+    padding: 0px 30px;
+    padding-top: 40px;
+  }
+  footer h3 {
+    width: 350px;
+    margin-top: 0;
+  }
+  footer p {
+    font-weight: 100;
+    margin-top: 0;
+  }
+}
+@media (min-width: 1024px) {
+  footer {
+    height: 130px;
+    justify-content: space-around;
+    align-items: start;
+    gap: 17vw;
+    padding: 0px 140px;
+    padding-top: 60px;
+  }
+  footer h3 {
+    font-size: 1.5rem;
+  }
+  footer p {
+    font-size: 1rem;
+  }
+}
+
+/*# sourceMappingURL=footer.css.map */

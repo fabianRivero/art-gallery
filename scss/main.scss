@@ -1,0 +1,124 @@
+@use "variables";
+@use "breakpoints" as *;
+
+.main {
+    padding: 0 4vw;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    h2 {
+        font-size: 3.5rem;
+        line-height: 50px;
+        font-weight: bolder;
+        margin-top: 25px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    p {
+        color: variables.$gray;
+        font-weight: 100;
+        line-height: 25px;
+        font-size: 1.1rem;
+        margin-top: -30px;
+    }
+
+    .gallery2 {
+        max-height: 450px;
+        object-fit: cover;
+        object-position: bottom;
+    }
+    .gallery3 {
+        max-height: 190px;
+        object-fit: cover;
+        object-position: 50% 60%;
+    }
+
+    .last-section {
+        background-color: variables.$black;
+        color: white;
+        padding:  20px 35px;
+
+        h2 {
+            width: 300px;
+        }
+
+        p {
+            color: white;
+            width: 300px;
+            font-weight: 100;
+        }
+    }
+
+    @include breakpoint($bp-md) {
+        margin-top: 15vh;
+        display: grid;
+        grid-template-rows:0.1fr 0.1fr 0.1fr;
+        grid-template-columns: 1fr 0.3fr 1fr;
+
+        gap: 7px;
+        align-items: stretch;
+
+        .main-text {
+            grid-area: 1 / 1 / 2 / 2;
+            padding: 15px 20px;
+        }
+
+        .gallery {
+            grid-area: 1 / 2 / 2 / 4;
+        }
+
+        .gallery2 {
+            grid-area: 2 / 1 / 4 / 3;
+        }
+
+        .gallery3 {
+            grid-area: 2 / 3 / 3 / 4;
+        }
+
+        .last-section {
+            grid-area: 3 / 3 / 4 / 4;
+            padding: 10px 25px;
+            p {
+                width: 85%;
+            }
+        }
+    }
+
+    @include breakpoint($bp-lg) {
+        gap: 12px;
+        grid-template-rows: 1fr 1fr 1fr;
+        grid-template-columns: 1fr 0.4fr 1fr;
+        gap: 15px;
+
+        .main-text {
+            max-width: 300px;
+        }
+
+        .gallery {
+            max-height: 350px;
+            object-fit: cover;
+            object-position: 0% 70%;
+        }
+
+        .gallery2 {
+            max-height: 700px;
+            object-position: 0% 75%;
+        }
+
+        .gallery3 {
+            max-height: 350px;
+        }
+
+        .last-section {
+            max-height: 295px;
+            padding: 40px 40px 0px 40px;
+            grid-area: 3 / 3 / 4 / 4;
+            p {
+                width: 85%;
+            }
+        }
+    }
+
+}

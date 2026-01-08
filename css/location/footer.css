@@ -1,0 +1,39 @@
+.footer {
+  margin-top: 0;
+  padding: 50px 30px;
+  background-color: #D5966C;
+  color: #151515;
+  display: flex;
+  justify-content: space-between;
+  gap: 45px;
+}
+.footer h3 {
+  font-size: 26px;
+  line-height: 22px;
+  font-weight: bold;
+  margin: 0;
+}
+.footer p {
+  color: #151515;
+  margin: 0;
+}
+.footer .socials svg {
+  fill: #151515;
+}
+@media (min-width: 768px) {
+  .footer {
+    padding: 50px;
+    padding-bottom: 30px;
+  }
+  .footer h3 {
+    width: 500px;
+  }
+}
+@media (min-width: 1024px) {
+  .footer {
+    padding: 80px 105px;
+    padding-bottom: 0;
+  }
+}
+
+/*# sourceMappingURL=footer.css.map */

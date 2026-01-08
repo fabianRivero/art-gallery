@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Outfit", sans-serif;
+}
+body img {
+  width: 100%;
+}
+body h1, body h2, body h3, body button {
+  font-family: "Big Shoulders", sans-serif;
+}
+
+/*# sourceMappingURL=body.css.map */

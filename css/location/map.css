@@ -1,0 +1,84 @@
+.map a {
+  display: flex;
+  align-items: center;
+  position: absolute;
+  top: 0px;
+  left: 0;
+  background-color: #151515;
+  color: white;
+  border: none;
+  letter-spacing: 3px;
+  font-weight: bold;
+  height: 48px;
+  width: 240px;
+  align-items: center;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+.map a::before {
+  content: "<";
+  font-size: 25px;
+  font-weight: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Nannum Gothic", sans-serif;
+  height: 0;
+  width: 0;
+  padding: 24px;
+  margin-right: 20px;
+  background-color: #D5966C;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+.map a::before:hover {
+  background-color: #151515;
+}
+.map a:hover {
+  background-color: #D5966C;
+}
+.map a:hover::before {
+  background-color: #151515;
+}
+.map .short-map {
+  height: 100vh;
+  object-fit: cover;
+}
+.map .mid-map {
+  display: none;
+}
+.map .long-map {
+  display: none;
+}
+@media (min-width: 768px) {
+  .map a {
+    left: 35px;
+  }
+  .map .short-map {
+    display: none;
+  }
+  .map .mid-map {
+    display: block;
+    height: 100vh;
+  }
+  .map .long-map {
+    display: none;
+  }
+}
+@media (min-width: 1024px) {
+  .map a {
+    left: 150px;
+  }
+  .map .short-map {
+    display: none;
+  }
+  .map .mid-map {
+    display: none;
+  }
+  .map .long-map {
+    display: block;
+  }
+}
+
+/*# sourceMappingURL=map.css.map */

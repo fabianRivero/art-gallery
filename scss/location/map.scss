@@ -1,0 +1,104 @@
+@use "../variables";
+@use "../breakpoints" as *;
+
+.map {
+    a {
+        display: flex;
+        align-items: center; 
+        position: absolute;
+        top: 0px;
+        left: 0;
+        background-color: variables.$black;
+        color: white;
+        border: none;
+        letter-spacing: 3px;
+        font-weight: bold;
+        height: 48px;
+        width: 240px;
+        align-items: center;
+        cursor: pointer;
+        text-decoration: none;
+        transition: background-color 0.3s ease;
+
+        &::before {
+            content: "<";
+            font-size: 25px;
+            font-weight: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: "Nannum Gothic", sans-serif;
+            height: 0;
+            width: 0;
+            padding: 24px;
+            margin-right: 20px;
+            background-color: variables.$orange;
+            color: white;
+            transition: background-color 0.3s ease;
+
+            &:hover {
+                background-color: variables.$black;
+            }                 
+        }
+
+        &:hover {
+            background-color: variables.$orange;
+            &::before {
+                background-color: variables.$black;               
+            }
+        }
+    }
+
+    .short-map {
+        height: 100vh;
+        object-fit: cover;
+    }
+
+    .mid-map {
+        display: none;
+    }
+
+    .long-map {
+        display: none;
+    }
+
+    @include breakpoint($bp-md) {
+        
+        a {
+            left: 35px;
+        }
+
+        .short-map {
+            display: none;
+        }
+
+        .mid-map {
+            display: block;
+            height: 100vh;
+        }
+
+        .long-map {
+            display: none;
+        }
+    }
+
+    @include breakpoint($bp-lg) {
+
+        a {
+            left: 150px;
+        }
+
+        .short-map {
+            display: none;
+        }
+
+        .mid-map {
+            display: none;
+        }
+
+        .long-map {
+            display: block;
+        }
+        
+    }
+}

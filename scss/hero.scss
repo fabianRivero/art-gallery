@@ -1,0 +1,145 @@
+@use "variables";
+@use "breakpoints" as *;
+
+.hero {
+    height: 100vh;
+    .hero-image {
+        height: 35vh;
+        object-fit: cover;
+    }
+    .hero-text {
+        padding: 0 4vw;
+        
+        h1 {
+            display: flex;
+            flex-direction: column;
+            color: variables.$black;
+            font-size: 4rem;
+            line-height: 70px;
+            margin-top: 25px;
+            max-width: 85%;   
+            margin-bottom: 20px;
+            font-weight: bolder;
+        }
+        p {
+            color: variables.$gray;
+            font-size: 1.1rem;
+            font-weight: 100;
+        }
+
+        a {
+            background-color: variables.$black;
+            color: white;
+            border: none;
+            letter-spacing: 3px;
+            font-weight: bold;
+            padding-left: 15px;
+            height: 48px;
+            display: inline-flex;
+            align-items: center;
+            cursor: pointer;
+            position: relative;
+            text-decoration: none;
+            transition: background-color 0.3s ease;
+
+            &::after {
+                content: ">";
+                font-size: 25px;
+                font-weight: 100;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-family: "Nannum Gothic", sans-serif;
+                height: 0;
+                padding: 24px 15px;
+                margin-left: 25px;
+
+                background-color: variables.$orange;
+                color: white;
+                transition: background-color 0.3s ease;
+
+                &:hover {
+                    background-color: variables.$black;
+                }                 
+            }
+
+            &:hover {
+                background-color: variables.$orange;
+                &::after {
+                    background-color: variables.$black;               
+                }
+            }
+        }
+    }
+
+    @include breakpoint($bp-md) {
+        display: flex;
+        
+        .hero-image {
+            height: 100%;
+            width: 55vw;
+            position: absolute;
+            z-index: -1;
+        }
+
+        .hero-text {
+            width: 47vw;
+            position: absolute;
+            right: 0;
+            top: 18%;
+        }
+    }
+
+    @include breakpoint($bp-lg) {
+        .hero-image-wrapper {
+            .hero-image {
+                width: 35vw;
+                margin-left: 33vw;
+            }
+
+            &::before {
+                content: "";
+                position: absolute;
+                top: 0;
+
+                height: 100%;
+                width: 33vw;        
+                background-color: variables.$black;
+
+                z-index: 0;          
+            }   
+        }
+
+        .hero-text {
+            left: 0;
+            width: 100%;
+            display: flex;
+            align-items: start;
+            margin-top: 80px;
+            justify-content: space-between;
+
+            h1 {
+                position: absolute;
+                color: white;
+                margin-left: 12vw;
+            }
+
+            div {
+                display: flex;
+                flex-direction: column;
+                gap: 25px;
+                margin-right: 23vw;
+                width: 270px;
+                position: absolute;
+                right: 0;
+
+                a {
+                    align-self: flex-start;
+                }
+            }
+
+        }
+    }
+
+}
+

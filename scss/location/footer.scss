@@ -1,0 +1,42 @@
+@use "../variables";
+@use "../breakpoints" as *;
+
+.footer {
+    margin-top: 0;
+    padding: 50px 30px;   
+    background-color: variables.$orange;
+    color: variables.$black;
+    display: flex;
+    justify-content: space-between;
+    gap: 45px;
+    h3 {
+        font-size: 26px;
+        line-height: 22px;
+        font-weight: bold;
+        margin: 0;
+    }
+
+    p {
+        color: variables.$black;
+        margin: 0;
+    }
+
+    .socials {
+        & svg {
+            fill: variables.$black;        
+        }
+    }
+
+    @include breakpoint($bp-md) {        
+        padding: 50px;
+        padding-bottom: 30px;
+        h3 {
+            width: 500px;
+        }
+    }
+
+    @include breakpoint($bp-lg) {        
+        padding: 80px 105px;
+        padding-bottom: 0;
+    }
+}

@@ -1,0 +1,68 @@
+@use "variables";
+@use "breakpoints" as *;
+
+footer {
+    margin-top: 80px;
+    padding: 15px 20px 30px 20px;
+    background-color: variables.$black;
+    color: white;
+    display: flex;
+    flex-direction: column;
+
+    h3 {
+        font-size: 1.3rem;
+        display: flex;
+        flex-direction: column;
+        line-height: 20px;
+    }
+
+    p {
+        font-size: 1rem;
+        margin-bottom: 35px;
+    }
+
+    .socials {
+        display: flex;
+        gap: 15px;
+        align-items: center;
+        img {
+            gap: 10px;
+            width: 18px;
+        }
+    }
+
+    @include breakpoint($bp-md) {
+        flex-direction: row;
+        height: 100px;
+        justify-content: space-between;
+        align-items: start;
+        gap: 17vw;
+        padding: 0px 30px;
+        padding-top: 40px;
+
+        h3 {
+            width: 350px;
+            margin-top: 0;
+        }
+        p {
+            font-weight: 100;
+            margin-top: 0;
+        }
+    }
+
+    @include breakpoint($bp-lg) {
+        height: 130px;
+        justify-content: space-around;
+        align-items: start;
+        gap: 17vw;
+        padding: 0px 140px;
+        padding-top: 60px;
+
+        h3 {
+            font-size: 1.5rem;
+        }
+        p {
+            font-size: 1rem;
+        }
+    }
+}
